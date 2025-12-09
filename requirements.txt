@@ -1,0 +1,7 @@
+ipykernel>=7.1.0
+pandas>=2.3.3
+numpy>=2.3.4
+matplotlib>=3.10.7
+seaborn>=0.13.2
+scikit-learn>=1.7.2
+kaggle>=1.7.4.5
